@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I recently graduated with a Bachelor of Engineering (B.Eng.) from Xidian University, majoring in Computer Science and Technology with a specialization in Big Data and Intelligence. I am currently taking a gap year as a visiting student at the ENCODE Lab, Westlake University, while seeking opportunities to pursue a PhD starting in Fall 2027.
+I recently earned my B.Eng. in Computer Science and Technology, with a specialization in Big Data and Intelligence, from Xidian University. I am currently taking a gap year as a visiting student at the ENCODE Lab, Westlake University, while seeking opportunities to pursue a PhD starting in Fall 2027.
 
 I have achieved the top academic rank in my major, authored/co-authored several research papers (published or under review), secured a Kaggle competition championship and completed the TOEFL iBT to meet international academic requirements. Additionally, my previous dedicated efforts in studying chemistry (First Prize in the Chinese Chemistry Olympiad) and physics (scored 100 in University Physics) have given me broader horizons and a more interdisciplinary perspective.
 
